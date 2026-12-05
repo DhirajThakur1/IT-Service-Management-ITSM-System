@@ -117,10 +117,10 @@ These limitations are documented to distinguish tested functionality from areas 
 
 ## 8. Project Structure
 
-
 IT-Service-Management-ITSM-System/
 │
 ├── README.md
+│
 ├── screenshots/
 │   ├── incident-management/
 │   ├── problem-management/
