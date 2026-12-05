@@ -116,7 +116,8 @@ The project includes practical testing of:
 These limitations are documented to distinguish tested functionality from areas requiring further development.
 
 ## 8. Project Structure
-///
+
+```text
 IT-Service-Management-ITSM-System/
 │
 ├── README.md
@@ -131,6 +132,7 @@ IT-Service-Management-ITSM-System/
 │
 └── documentation/
     └── project-report.pdf
+```
 
 ## 9. Project Information
 
